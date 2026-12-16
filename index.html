@@ -24,6 +24,7 @@ header p{margin:0}
 .sub a{color:var(--bandink);text-decoration:underline;text-decoration-color:#ff8a70;text-underline-offset:3px}
 .sub a:hover{color:#ff8a70}
 h1{font-size:clamp(30px,4.6vw,48px);line-height:1.05;margin:0 0 14px;font-weight:700;max-width:22ch}
+.by{color:var(--bandink);font-weight:500;margin-bottom:10px!important;max-width:68ch}
 .sub{max-width:68ch;color:#cfc9c1}
 .sub b{color:var(--bandink);font-weight:500}
 .figs{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:22px}
@@ -63,17 +64,16 @@ details[open]>summary .tw{transform:rotate(90deg)}
 .grp>summary{font-weight:500;padding-left:30px}
 .grp>summary .code{font-weight:500}
 .items{padding:2px 0 8px}
-.row{display:grid;grid-template-columns:3.4em 6.2em minmax(0,1fr) minmax(0,1fr) 7.5em;gap:2px 14px;padding:8px 14px 8px 46px;border-top:1px dashed var(--line);font-size:15px;align-items:baseline}
+.row{display:grid;grid-template-columns:6.2em minmax(0,1fr) minmax(0,1fr) 7.5em;gap:2px 14px;padding:8px 14px 8px 46px;border-top:1px dashed var(--line);font-size:15px;align-items:baseline}
 .l6{border-top:1px solid var(--line)}
 .l6>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:20px 5.2em minmax(0,1fr) minmax(0,1fr) auto;gap:4px 14px;align-items:baseline;padding:10px 14px 10px 46px;font-size:15px}
 .l6>summary:hover{background:color-mix(in srgb,var(--acc) 6%,transparent)}
 .l6 .row{padding-left:62px}.l6 .head{padding-left:62px}
-.row .nt{grid-column:3/5;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2px 14px;font-size:14px;color:var(--mute)}
+.row .nt{grid-column:2/4;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2px 14px;font-size:14px;color:var(--mute)}
 .row .nt span:only-child{grid-column:1/3}
-.row .tg{grid-column:3/6;font-size:13px;color:var(--mute)}
+.row .tg{grid-column:2/5;font-size:13px;color:var(--mute)}
 .row .tg .inf{color:var(--acc);border:1px solid currentColor;border-radius:4px;padding:0 5px;margin-right:8px}
 .row:target,.row.flash{background:var(--hi)}
-.row .no{color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums}
 .row .code{font-weight:500}
 .row .code a{color:inherit;text-decoration:none}
 .row .code a:hover{text-decoration:underline}
@@ -81,7 +81,7 @@ details[open]>summary .tw{transform:rotate(90deg)}
 .row .vn{color:var(--mute)}
 .row .u{color:var(--mute);font-size:14px}
 .row .u em{font-style:normal;display:block}
-.head{display:grid;grid-template-columns:3.4em 6.2em minmax(0,1fr) minmax(0,1fr) 7.5em;gap:2px 14px;padding:0 14px 6px 46px;color:var(--mute);font-size:13px}
+.head{display:grid;grid-template-columns:6.2em minmax(0,1fr) minmax(0,1fr) 7.5em;gap:2px 14px;padding:0 14px 6px 46px;color:var(--mute);font-size:13px}
 .un{font-size:12px;color:var(--mute);border:1px solid var(--line);border-radius:4px;padding:0 4px}
 mark{background:var(--hi);color:inherit;border-radius:2px;padding:0 1px}
 .hide{display:none!important}
@@ -100,7 +100,6 @@ footer li{margin-bottom:6px}
  .l6 .row{padding-left:34px}
  .row .nt,.row .tg{grid-column:2}.row .nt{grid-template-columns:minmax(0,1fr)}.row .nt span:only-child{grid-column:1}
  .row{grid-template-columns:6.4em minmax(0,1fr);padding-left:22px}
- .row .no{display:none}
  .row .en,.row .vn,.row .u{grid-column:2}
  .row .u em{display:inline}.row .u em+em::before{content:" / "}
  .head{display:none}
@@ -113,6 +112,7 @@ footer li{margin-bottom:6px}
  <div class="wrap">
   <p class="kick">Online appendix</p>
   <h1>Vietnam Classification of Product by Activity 2010 (VCPA 2010)</h1>
+<p class="by">Compiled by Tung NGUYEN, Assistant Professor at the Graduate School of Economics, Hitotsubashi University.</p>
 <p class="sub"> The official <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fdatafiles.chinhphu.vn%2Fcpp%2Ffiles%2Fvbpq%2F2010%2F05%2F99914_qd39cp2.xls&amp;wdOrigin=BROWSELINK" target="_blank" rel="noopener">Vietnam Classification of Product by Activity 2010</a> (VCPA 2010), issued under <b>Decision 39/2010/QĐ-TTg</b>, defines product codes up to 7 digits. The General Statistics Office of Vietnam extends it to 8-digit product codes for use in the Vietnam Enterprise Surveys, including industrial products (section C) and completed construction works (section F). These codes are listed here with their original Vietnamese names and an English translation. Browse the tree or search by code or by name in either language. Vietnamese search works with or without diacritics.</p>  <div class="figs" id="figs"></div>
  </div>
 </header>
@@ -137,10 +137,10 @@ footer li{margin-bottom:6px}
    <ul>
     <li>Codes and Vietnamese names follow the official VCPA 2010 product list.</li>
     <li>English names are the translation using Claude Code with the author's supervision. They follow standard CPC, HS and EU PRODCOM wording where the Vietnamese item matches. "n.e.c." means not elsewhere classified (chưa được phân vào đâu).</li>
-    <li>Nos. 259, 308, 1867 to 1870, 2645, 2727 and 2728 have 7-digit codes in the source, one digit short. They are kept as published.</li>
+    <li>Codes 1061005, 1074090, 2710231 to 2710234, 3011022, 3092021 and 3092029 have 7 digits in the source, one digit short. They are kept as published.</li>
     <li><b>Construction works (section F).</b> The section F hierarchy and Vietnamese names follow Decision 39/2010/QĐ-TTg verbatim. The 8-digit codes come from the GSO list of completed construction works used in the Vietnam Enterprise Surveys, 2010 to 2013.</li>
     <li>In section F the first 6 digits of each 8-digit code always match a VCPA 6-digit code, so each item sits under its correct 6-digit heading. The 7th digit does not always follow VCPA's 7-digit level, because GSO renumbered items within some 6-digit groups. For example, 4220023x are power plants in the GSO list, while VCPA 4220023 is local power and telecom lines. The first 6 digits are therefore the safe link to VCPA.</li>
-    <li>Items marked "2010 only, name inferred" appear only in the 2010 survey data. These codes are for consutruction services. No 2010 code list was found, so each takes the name of the VCPA 7-digit item that its first 7 digits match, and its unit is unknown. This inference is weakest for 42200210, 42200220, 42200230 and 42200240, which may instead be totals for the GSO groups that reuse those 7-digit stems.</li>
+    <li>Items marked "2010 only, name inferred" appear only in the 2010 survey data. These codes are for construction services. No 2010 code list was found, so each takes the name of the VCPA 7-digit item that its first 7 digits match, and its unit is unknown. This inference is weakest for 42200210, 42200220, 42200230 and 42200240, which may instead be totals for the GSO groups that reuse those 7-digit stems.</li>
     <li>Million VND covers both "Triệu đồng" and "Triệu VNĐ". Unit and piece cover "Chiếc" and "Cái". In section F, "Work (project)" translates "Công trình", a count of completed works.</li>
    </ul>
   </details>
@@ -179,11 +179,11 @@ let id=0;
 const html=n=>{
  n.id='n'+(id++);
  if(n.t===3){
-  return `<div class="row" id="p-${esc(n.code)}" data-i="${n.id}"><span class="no">${n.no||'<span class="un">no number</span>'}</span><span class="code"><a href="#p-${esc(n.code)}">${esc(n.code)}</a></span><span class="en">${esc(n.en)}</span><span class="vn" lang="vi">${esc(n.vn)}</span><span class="u">${unit(n)}</span>${n.nv||n.ne?`<span class="nt">${n.ne?`<span>${esc(n.ne)}</span>`:''}${n.nv?`<span lang="vi">${esc(n.nv)}</span>`:''}</span>`:''}${n.yr||n.inf?`<span class="tg">${n.inf?'<span class="inf">2010 only, name inferred</span>':''}${n.yr&&!n.inf?`In survey data: ${esc(n.yr)}`:''}</span>`:''}</div>`;
+  return `<div class="row" id="p-${esc(n.code)}" data-i="${n.id}"><span class="code"><a href="#p-${esc(n.code)}">${esc(n.code)}</a></span><span class="en">${esc(n.en)}</span><span class="vn" lang="vi">${esc(n.vn)}</span><span class="u">${unit(n)}</span>${n.nv||n.ne?`<span class="nt">${n.ne?`<span>${esc(n.ne)}</span>`:''}${n.nv?`<span lang="vi">${esc(n.nv)}</span>`:''}</span>`:''}${n.yr||n.inf?`<span class="tg">${n.inf?'<span class="inf">2010 only, name inferred</span>':''}${n.yr&&!n.inf?`In survey data: ${esc(n.yr)}`:''}</span>`:''}</div>`;
  }
  const c=pcount(n);
  const hasRows=n.kids.some(x=>x.t===3);
- const head=hasRows?'<div class="head"><span>No.</span><span>Code</span><span>English</span><span>Vietnamese</span><span>Unit</span></div>':'';
+ const head=hasRows?'<div class="head"><span>Code</span><span>English</span><span>Vietnamese</span><span>Unit</span></div>':'';
  const sum=`<summary><span class="tw" aria-hidden="true">▶</span><span class="code">${esc(n.code)}</span><span class="en">${esc(n.en)}</span><span class="vn" lang="vi">${esc(n.vn)}</span><span class="n">${c} item${c>1?'s':''}</span></summary>`;
  return `<details class="${cls[n.t]}" data-i="${n.id}">${sum}${hasRows?`<div class="items">${head}${n.kids.filter(x=>x.t===3).map(html).join('')}</div>`:''}${n.kids.filter(x=>x.t!==3).map(html).join('')}</details>`;
 };
